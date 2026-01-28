@@ -1,0 +1,56 @@
+# =====================
+# OS
+# =====================
+.DS_Store
+
+# =====================
+# IDE
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# Unity generated
+# =====================
+Library/
+Temp/
+Logs/
+UserSettings/
+Obj/
+Build/
+Builds/
+
+# =====================
+# Visual Studio / Rider
+# =====================
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# =====================
+# Unity config (EXCLUDED BY CHOICE)
+# =====================
+Packages/
+ProjectSettings/
+
+# =====================
+# Assets: allowlist
+# =====================
+Assets/*
+!Assets/Scripts/
+!Assets/Scripts/**
+
+!Assets/Prefabs/
+!Assets/Prefabs/**
+
+!Assets/Resources/
+!Assets/Resources/**
+
+# Keep meta files for allowed folders
+!Assets/Scripts.meta
+!Assets/Prefabs.meta
+!Assets/Resources.meta
